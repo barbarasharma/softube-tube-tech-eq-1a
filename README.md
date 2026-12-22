@@ -62,3 +62,4 @@ Set the low cut first, every single time. It teaches you how the passive bands b
 Softube and Tube Tech are trademarks of their respective owners. Softube Tube Tech EQ 1a is a plugin emulation and is not affiliated with or endorsed by the original hardware manufacturer beyond the licensed naming.
 
 <!-- m:93b6a04374 -->
+
